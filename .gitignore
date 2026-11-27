@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+data/
+external/
+assets/
+runs/cache/
+runs/models/
+runs/logs/
+runs/*.tmp.npz
+paper/supplement.md
+paper/figures/
+.env

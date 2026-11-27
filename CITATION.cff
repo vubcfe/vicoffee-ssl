@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and the ViCoffee-S2 dataset."
+title: "Local versus global self-supervised pretraining for smallholder coffee mapping from Sentinel-2 time series with scarce labels and persistent clouds — code and results"
+authors:
+  - family-names: Bui
+    given-names: Cao Vu
+license: MIT
+references:
+  - type: article
+    title: "ViCoffee-S2: A Sentinel-2 time-series dataset for self-supervised and label-efficient coffee classification in the Central Highlands of Vietnam"
+    authors:
+      - family-names: Bui
+        given-names: Cao Vu
+    journal: "Data in Brief"
+    volume: 69
+    start: 113453
+    year: 2026
+    doi: 10.1016/j.dib.2026.113453

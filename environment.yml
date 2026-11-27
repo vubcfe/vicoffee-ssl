@@ -1,0 +1,18 @@
+# Main environment (pretraining, fine-tuning, robustness, cross-year, analysis, figures).
+# Versions used for the reported runs: Python 3.11, torch 2.11 (CUDA 13.0), numpy 2.4, pandas 2.3,
+# scipy 1.17, scikit-learn 1.9, h5py 3.16, einops 0.8 (Galileo).
+name: vicoffee-ssl
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch>=2.7
+      - numpy>=2.0
+      - pandas>=2.3
+      - scipy>=1.17
+      - scikit-learn>=1.9
+      - h5py>=3.16
+      - einops>=0.8
+      - matplotlib
+      - tabulate

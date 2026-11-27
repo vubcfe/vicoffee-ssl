@@ -1,0 +1,12 @@
+# Separate environment, only for tessera_fetch.py (reads TESSERA v1.1 embeddings from the public icechunk store).
+name: tessera312
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - icechunk==2.4.0
+      - zarr==3.4.2
+      - numcodecs[pcodec]==0.17.1
+      - numpy
+      - h5py

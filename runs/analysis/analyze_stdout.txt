@@ -1,0 +1,93 @@
+# Analysis (6030 rows, methods: data-far55, data-n14, data-n28, data-n55, data-near55, data-trans, mae-cloud, mae-cloud-lin, mae-cloud-orig, mae-cloud@lr1e-4, mae-cloud@lr3e-4, mae-cloudsame, mae-mon, mae-mon@lr1e-4, mae-mon@lr3e-4, mae-rand, mae-rand-lin, mae-rand-orig, mae-rand75, mae-rand75@lr1e-4, mae-rand75@lr3e-4, mae-rand@lr1e-4, mae-rand@lr3e-4, mae-season, mae-span, mae-span@lr1e-4, mae-span@lr3e-4, presto, presto-lin, presto@lr1e-4, presto@lr3e-4, rf, scratch, scratch-mon, scratch-orig)
+
+Best local MAE by mean val BA (2025, 5%): **mae-span**; H3 uses mae-span@lr1e-4 vs presto@lr3e-4 (val-selected lr)
+
+| method            |   val_bal_acc |
+|:------------------|--------------:|
+| data-far55        |        0.8384 |
+| data-n14          |        0.8405 |
+| data-n28          |        0.8417 |
+| data-n55          |        0.8376 |
+| data-near55       |        0.8433 |
+| data-trans        |        0.8382 |
+| mae-cloud         |        0.8299 |
+| mae-cloud-lin     |        0.8229 |
+| mae-cloud-orig    |        0.8295 |
+| mae-cloud@lr1e-4  |        0.8291 |
+| mae-cloud@lr3e-4  |        0.8306 |
+| mae-cloudsame     |        0.8212 |
+| mae-mon           |        0.8288 |
+| mae-mon@lr1e-4    |        0.8323 |
+| mae-mon@lr3e-4    |        0.8322 |
+| mae-rand          |        0.8295 |
+| mae-rand-lin      |        0.8292 |
+| mae-rand-orig     |        0.8308 |
+| mae-rand75        |        0.8396 |
+| mae-rand75@lr1e-4 |        0.8394 |
+| mae-rand75@lr3e-4 |        0.8384 |
+| mae-rand@lr1e-4   |        0.8315 |
+| mae-rand@lr3e-4   |        0.832  |
+| mae-season        |        0.8288 |
+| mae-span          |        0.8396 |
+| mae-span@lr1e-4   |        0.8432 |
+| mae-span@lr3e-4   |        0.8421 |
+| presto            |        0.797  |
+| presto-lin        |        0.7653 |
+| presto@lr1e-4     |        0.7985 |
+| presto@lr3e-4     |        0.8005 |
+| rf                |      nan      |
+| scratch           |        0.8148 |
+| scratch-mon       |        0.8043 |
+| scratch-orig      |        0.8167 |
+
+## Primary family (2025, 5% labels)
+
+| H   | A               | B             |   year |   ratio |   n_sites |   mean_diff_pp |   median_diff_pp |   ci_lo |   ci_hi |   sites_A_better |   p_one_sided |   p_signflip |   p_holm | supported   |
+|:----|:----------------|:--------------|-------:|--------:|----------:|---------------:|-----------------:|--------:|--------:|-----------------:|--------------:|-------------:|---------:|:------------|
+| H1  | mae-rand        | scratch       |   2025 |    0.05 |        10 |         2.5853 |           2.4633 |  1.4013 |  3.882  |                9 |        0.0029 |       0.0029 |   0.0059 | True        |
+| H2  | mae-cloud       | mae-rand      |   2025 |    0.05 |        10 |        -0.4393 |          -0.37   | -1.224  |  0.3074 |                5 |        0.8623 |       0.8379 |   0.8623 | False       |
+| H3  | mae-span@lr1e-4 | presto@lr3e-4 |   2025 |    0.05 |        10 |         4.0767 |           3.6933 |  2.9387 |  5.2624 |               10 |        0.001  |       0.001  |   0.0029 | True        |
+
+## Mean per-site BA (%), by year and label ratio
+
+|                               |   0.05 |    0.1 |    0.5 |      1 |
+|:------------------------------|-------:|-------:|-------:|-------:|
+| ('data-far55', '2025')        |  81.28 | nan    | nan    |  83.81 |
+| ('data-n14', '2025')          |  82.21 | nan    | nan    |  83.81 |
+| ('data-n28', '2025')          |  81.64 | nan    | nan    |  84.16 |
+| ('data-n55', '2025')          |  82.05 | nan    | nan    |  83.56 |
+| ('data-near55', '2025')       |  81.9  | nan    | nan    |  84.41 |
+| ('data-trans', '2025')        |  81.76 | nan    | nan    |  83.4  |
+| ('mae-cloud', '2023')         |  79.44 |  79.26 |  81.89 |  81.33 |
+| ('mae-cloud', '2024')         |  80.12 |  80.82 |  82.46 |  83.15 |
+| ('mae-cloud', '2025')         |  80.55 |  80.86 |  82.55 |  83.59 |
+| ('mae-cloud-lin', '2025')     |  79.83 |  80.53 |  81.25 |  81.07 |
+| ('mae-cloud-orig', '2025')    |  80.6  | nan    | nan    |  82.79 |
+| ('mae-cloud@lr1e-4', '2025')  |  79.89 | nan    | nan    | nan    |
+| ('mae-cloud@lr3e-4', '2025')  |  80.44 | nan    | nan    | nan    |
+| ('mae-cloudsame', '2025')     |  79.31 |  80.08 |  82.12 |  83.3  |
+| ('mae-mon', '2025')           |  80.99 |  81.83 |  83.04 |  83.14 |
+| ('mae-mon@lr1e-4', '2025')    |  81.48 | nan    | nan    | nan    |
+| ('mae-mon@lr3e-4', '2025')    |  81.03 | nan    | nan    | nan    |
+| ('mae-rand', '2023')          |  80.53 |  80.94 |  81.59 |  83.09 |
+| ('mae-rand', '2024')          |  79.15 |  81.13 |  83.19 |  82.79 |
+| ('mae-rand', '2025')          |  80.99 |  81.53 |  83.31 |  83.27 |
+| ('mae-rand-lin', '2025')      |  80.89 |  81.67 |  82.31 |  82.11 |
+| ('mae-rand-orig', '2025')     |  80.94 | nan    | nan    |  83.22 |
+| ('mae-rand75', '2025')        |  80.99 |  82.84 |  83.75 |  83.92 |
+| ('mae-rand75@lr1e-4', '2025') |  81.03 | nan    | nan    | nan    |
+| ('mae-rand75@lr3e-4', '2025') |  81.85 | nan    | nan    | nan    |
+| ('mae-rand@lr1e-4', '2025')   |  80.4  | nan    | nan    | nan    |
+| ('mae-rand@lr3e-4', '2025')   |  80.62 | nan    | nan    | nan    |
+| ('mae-season', '2025')        |  80.23 |  81.6  |  82.46 |  83.2  |
+| ('mae-span', '2025')          |  81.86 |  82.09 |  82.61 |  84.06 |
+| ('mae-span@lr1e-4', '2025')   |  81.77 | nan    | nan    | nan    |
+| ('mae-span@lr3e-4', '2025')   |  82.14 | nan    | nan    | nan    |
+| ('presto', '2023')            |  75.94 |  76.28 |  78.66 |  79.5  |
+| ('presto', '2024')            |  75.56 |  77.49 |  77.62 |  78.8  |
+| ('presto', '2025')            |  77.05 |  78.61 |  80.43 |  81.13 |
+| ('presto-lin', '2025')        |  75.2  |  76.56 |  77.44 |  77.19 |
+| ('presto@lr1e-4', '2025')     |  77.31 | nan    | nan    | nan    |
+| ('presto@lr3e-4', '2025')     |  77.69 | nan    | nan    | nan    |
+| ('rf', '2023')                |  75.69 |  77.23 |  79.14 |  79.81 |
+| ('rf', '2024')                |  76.44 |  77.7  |  79.35 |  79.7
